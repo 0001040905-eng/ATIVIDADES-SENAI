@@ -17,3 +17,15 @@ while True:
     print("[0] sair")
     op = input("\nDigite sua opção ")
 
+#Escolha de opções
+    if op == "1":
+        print(f"\nResultado da conversão: {transformar1(a):.2f}")
+    elif op == "2":
+         print(f"\nResultado da conversão: {transformar2(a):.2f}")
+    elif op == "3":
+        print(f"\nResultado da conversão: {transformar3(a):.2f}")
+    elif op == "0":
+        print("programa finaliado com sucesso")
+        break
+    else:
+        print("AÇÃO NÃO DISPONIVEL!!!")
